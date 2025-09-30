@@ -1,0 +1,21 @@
+
+### GET all users
+GET http://localhost:8080/users
+
+<> 2025-09-29T181744.200.json
+
+### GET user with ID==1
+GET http://localhost:8080/users/1
+
+###
+POST http://localhost:8080/users
+Content-Type: application/json
+
+{
+  "username": "Kees",
+  "password": "pwd",
+  "email": "kees@avans.nl",
+  "role": "USER"
+}
+
+###
